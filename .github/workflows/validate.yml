@@ -8,8 +8,12 @@ jobs:
         - name: get-repo-code
           uses: actions/checkout@v3
 
-        - name: get-repo-code
+        - name: Validate index.html
           run: test -f index.html
 
-        - name: get-repo-code
+        - name: Validate script.js
           run: test -f script.js
+
+
+        - name: Validate script.js
+          run: node --check script.js
