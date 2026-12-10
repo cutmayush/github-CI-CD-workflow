@@ -1,5 +1,9 @@
 name: jobs Test
-on: workflow_dispatch
+on:
+    workflow_run:
+        workflows: [First workflow]
+        types:
+            - completed
 jobs:
     validate-index-file:
         runs-on: ubuntu-latest
