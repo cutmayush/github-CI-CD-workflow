@@ -39,6 +39,7 @@ jobs:
           run: node --check script.js
 
         - name: Validate index.html
-          run: npx htmlhint index.html
+          run: npx html hint index.html
+        
           
-
+        

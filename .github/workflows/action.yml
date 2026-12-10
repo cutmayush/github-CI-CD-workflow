@@ -1,5 +1,5 @@
 name: First workflow
-on:  push
+on: push
 jobs:
     first-job:
         runs-on: ubuntu-latest
@@ -9,4 +9,4 @@ jobs:
           - name: Bye Github action
             run: echo "Bye github actions"         
           - name: fail job intentionally
-            run: exit 1
+            run: exit 0
