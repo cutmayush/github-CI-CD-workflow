@@ -1,5 +1,5 @@
 name: jobs Test
-on: workflow_dispatch
+on: push
 jobs:
     validate-index-file:
         runs-on: ubuntu-latest
@@ -23,7 +23,7 @@ jobs:
           
           
     validate-code:
-        #needs: [validate-index-file, validate-script-file]
+        needs: [validate-index-file, validate-script-file]
         runs-on: ubuntu-latest
 
         steps:
