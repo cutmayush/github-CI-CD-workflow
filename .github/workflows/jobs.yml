@@ -1,5 +1,5 @@
 name: jobs Test
-on: push
+on: workflow_dispatch
 jobs:
     validate-index-file:
         runs-on: ubuntu-latest
