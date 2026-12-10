@@ -9,4 +9,4 @@ jobs:
           - name: Bye Github action
             run: echo "Bye github actions"         
           - name: fail job intentionally
-            run: exit 0
+            run: exit 1
